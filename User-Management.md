@@ -1,6 +1,6 @@
 ## Terms
 
-**Superuser **(= Sysadmin) 
+**Superuser** (= Sysadmin) 
 Keycloak user that has full access to all features on Keycloak. Not a DINA user (at least not yet).
 
 **Administrator**
