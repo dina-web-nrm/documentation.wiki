@@ -20,15 +20,6 @@ See also (Guidelines)[https://github.com/DINA-Web/guidelines].
 - Recording revision history TBD @todo
 - Module failure policy TBD @todo
 
-## User flow 
-
-### 1. User account management
-
-Example of a chart made with draw.io:
-
-![](https://github.com/DINA-Web/documentation/blob/master/charts/user-management-flow.png)
-
-
 ## Technical documentation maintained elsewhere
 
 - Data model
@@ -37,3 +28,4 @@ Example of a chart made with draw.io:
 - [DINA Guidelines -repository](https://github.com/DINA-Web/guidelines)
 - [Technical news -blog](http://blog.dina-web.net/) (partly outdated)
 - [Currently available services](https://dina-web.net/)
+- Internal documentation on Redmine
