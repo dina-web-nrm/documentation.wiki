@@ -15,15 +15,15 @@ This manual gives an overview of the DINA-Web collection management system. It w
    - Botanical collections
    - Geological collections
    - Paleontological collections
-   - Observation records
+   - Observation records (?)
    - Living collections (by Edinborough)
    - Molecular data (by seqDB)
 
 # Principles
 
-- Usable by major Swedish museums.
+- Usable by major Swedish museums, and other partners as agreed.
 - Web-based: Works with modern web browsers, without requiring additional plugins.
-- Open source: All source code and manuals made within the project is published online and licensed as open source. Preferred licenses: LINK
+- Open source: All source code and manuals made within the project is published online and licensed as open source. [Preferred licenses](https://dina-web.net/licensing.html)
 - Modular service-oriented architecture: DINA is an evolving ecosystem composed of independent modules built in different technologies that communicate by RESTful JSON-API's. Modules are packaged into Docker-containers, which could be self-hosted if needed. The design is intended to facilitate module-independent and distrubuted development, and re-use of the modules.
 - Supports several languages: UI will be in both English and Swedish, adding additional languages is possible.
 - Project uses agile development methods, which aim for fast deployment using simple solutions, iterative development based on user feedback, and continuous improvement.
