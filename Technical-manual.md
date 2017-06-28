@@ -9,6 +9,7 @@ Guidelines document both binding and recommended practices
 * [Licensing guidelines](https://dina-web.net/licensing.html) - DRAFT?
 * [Release guidelines](https://github.com/DINA-Web/guidelines/blob/master/DINA-Web-Release-Guidelines.md) - DRAFT
 * [Quality Assurance guidelines](https://github.com/DINA-Web/guidelines/blob/master/DINA-Web-QA-Guidelines.md) - DRAFT
+* [Security guidelines](https://github.com/DINA-Web/guidelines/blob/master/DINA-Cybersecurity-Guidelines.md)
 
 ## Technology stack
 
