@@ -1,5 +1,16 @@
 This technical manual describes how to install, administer and develop the DINA-Web system. Note that parts of the manual are on the [Redmine wiki](https://support.dina-web.net/projects/dina-web-collection-management-system/wiki/Wiki) and not public.
 
+See also (Guidelines)[https://github.com/DINA-Web/guidelines].
+
+## Technology
+
+- Front-end using Ember.js
+- Back-end using different tools to create JSON-API -compatible RESTful API's. See [JSON-API guidelines](https://github.com/DINA-Web/guidelines) for how to apply the JSON-API-standard.
+- User management based on Keycloak.
+- Modularization using Docker. See Docker practices. [LINK]
+- Collection database using a open-source relational database (starting with MySQL) and [DINA collections data model](https://github.com/DINA-Web/dina-collections-data-model).
+- Taxonomy backend to be decided later, based on evaluations of different tools
+
 ## User flow 
 
 ### 1. User account management
