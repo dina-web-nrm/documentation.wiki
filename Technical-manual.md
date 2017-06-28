@@ -17,8 +17,8 @@ See also (Guidelines)[https://github.com/DINA-Web/guidelines].
    - Core collection units normalized (collected/catalogued/identified etc. units)
    - Localities normalized, but free-text allowed also
    - Taxonomy normalized later
-- Recording revision history TBD
-- Module failure policy TBD
+- Recording revision history TBD @todo
+- Module failure policy TBD @todo
 
 ## User flow 
 
