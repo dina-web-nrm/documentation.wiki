@@ -1,3 +1,9 @@
+Account management system can be used to manage
+- Users
+- Organizations including projects
+- Collections?
+- Roles
+
 ## Terms
 
 **Superuser** (= Sysadmin) 
