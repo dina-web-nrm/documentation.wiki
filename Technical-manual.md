@@ -1,6 +1,12 @@
 This technical manual describes how to install, administer and develop the DINA-Web system. Note that parts of the manual are on the [Redmine wiki](https://support.dina-web.net/projects/dina-web-collection-management-system/wiki/Wiki) and not public.
 
-## Technical documentation maintained elsewhere:
+## User flow 
+
+### 1. User account management
+
+
+
+## Technical documentation maintained elsewhere
 
 - Data model
    - [DINA collections data model -respository](https://github.com/DINA-Web/dina-collections-data-model)
