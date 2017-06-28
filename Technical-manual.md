@@ -1,6 +1,14 @@
-This technical manual describes how to install, administer and develop the DINA-Web system. Note that parts of the manual are on the [Redmine wiki](https://support.dina-web.net/projects/dina-web-collection-management-system/wiki/Wiki) and not public.
+This technical manual describes the technical side of DINA-Web and its modules, as well as decisions, plans and operating instructions. Many of the [repositories](https://github.com/DINA-Web) also contain technical details. 
 
-See also (Guidelines)[https://github.com/DINA-Web/guidelines].
+## Guidelines
+
+Guidelines document both binding and recommended practices
+
+* [JSON-API (Web-API  guidelines)](https://github.com/DINA-Web/guidelines/blob/master/DINA-Web-API-Guidelines.md) - WORK-IN-PROGRESS
+* [Style guidelines](https://dina-web.net/style.html) - DRAFT
+* [Licensing guidelines](https://dina-web.net/licensing.html) - DRAFT?
+* [Release guidelines](https://github.com/DINA-Web/guidelines/blob/master/DINA-Web-Release-Guidelines.md) - DRAFT
+* [Quality Assurance guidelines](https://github.com/DINA-Web/guidelines/blob/master/DINA-Web-QA-Guidelines.md) - DRAFT
 
 ## Technology stack
 
@@ -22,10 +30,10 @@ See also (Guidelines)[https://github.com/DINA-Web/guidelines].
 
 ## Technical documentation maintained elsewhere
 
+Note that part of the documentation is on the [Redmine wiki](https://support.dina-web.net/projects/dina-web-collection-management-system/wiki/Wiki) and not public.
+
 - Data model
    - [DINA collections data model -respository](https://github.com/DINA-Web/dina-collections-data-model)
    - [DINA collections entities and attributes -wiki](https://www.dina-project.net/wiki/DINA_collections_entities_and_attributes)
-- [DINA Guidelines -repository](https://github.com/DINA-Web/guidelines)
 - [Technical news -blog](http://blog.dina-web.net/) (partly outdated)
 - [Currently available services](https://dina-web.net/)
-- Internal documentation on Redmine
