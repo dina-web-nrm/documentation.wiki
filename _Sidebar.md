@@ -2,4 +2,4 @@
 - [[Overview]]
 - [[User Manual]]
 - [[Technical Manual]]
-   - [[User management]]
+   - [[Account management]]
