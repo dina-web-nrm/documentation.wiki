@@ -1,0 +1,22 @@
+## Terms
+
+**Superuser **(= Sysadmin) 
+Keycloak user that has full access to all features on Keycloak. Not a DINA user (at least not yet).
+
+**Administrator**
+Can approve new users to DINA.
+
+**Basic user**
+Can add and edit specimens.
+
+**Unapproved user**
+User that has not been approved by admin. Cannot login to DINA.
+
+## User flow 
+
+### 1. User account management
+
+Example of a chart made with draw.io:
+
+![](https://github.com/DINA-Web/documentation/blob/master/charts/user-management-flow.png)
+
