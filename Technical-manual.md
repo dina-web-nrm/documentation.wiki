@@ -4,6 +4,9 @@ This technical manual describes how to install, administer and develop the DINA-
 
 ### 1. User account management
 
+Example of a chart made with draw.io:
+
+![](https://github.com/DINA-Web/documentation/blob/master/charts/user-management-flow.png)
 
 
 ## Technical documentation maintained elsewhere
