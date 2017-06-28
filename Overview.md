@@ -7,10 +7,8 @@ This manual gives an overview of the DINA-Web collection management system. It w
 
 # Goals
 
-- **Primary goal: DINA-Web makes collection management effective.**
+- **Primary goal: DINA-Web makes collection management effective.** Collection management can include managing new accessions, specimen digitization, collection reorganization and maintenance, yearly reporting, loans and other transactions.
 - Secondary goal: DINA-Web makes collection data accessible for research.
-
-# Principles
 
 - Includes
    - Zoological collections
@@ -20,7 +18,16 @@ This manual gives an overview of the DINA-Web collection management system. It w
    - Observation records
    - Living collections (by Edinborough)
    - Molecular data (by seqDB)
-- Is usable by major Swedish museums
+
+# Principles
+
+- Usable by major Swedish museums.
+- Web-based: Works with modern web browsers, without requiring additional plugins.
+- Open source: All source code and manuals made within the project is published online and licensed as open source. Preferred licenses: LINK
+- Modular service-oriented architecture: DINA is an evolving ecosystem composed of independent modules built in different technologies that communicate by RESTful JSON-API's. Modules are packaged into Docker-containers, which could be self-hosted if needed. The design is intended to facilitate module-independent and distrubuted development, and re-use of the modules.
+- Supports several languages: UI will be in both English and Swedish, adding additional languages is possible.
+- Project uses agile development methods, which aim for fast deployment using simple solutions, iterative development based on user feedback, and continuous improvement.
+- Modern guidelines for IT and data security and software design are followed.
 
 # Deliverables
 
