@@ -10,6 +10,7 @@ Guidelines document both binding and recommended practices
 * [Release guidelines](https://github.com/DINA-Web/guidelines/blob/master/DINA-Web-Release-Guidelines.md) - DRAFT
 * [Quality Assurance guidelines](https://github.com/DINA-Web/guidelines/blob/master/DINA-Web-QA-Guidelines.md) - DRAFT
 * [Security guidelines](https://github.com/DINA-Web/guidelines/blob/master/DINA-Cybersecurity-Guidelines.md) - DRAFT
+* [Batch import guidelines](https://github.com/DINA-Web/batch-import) - OLD?
 
 ## Technology stack
 
