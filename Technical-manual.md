@@ -12,14 +12,14 @@ Guidelines document both binding and recommended practices
 * [Security guidelines](https://github.com/DINA-Web/guidelines/blob/master/DINA-Cybersecurity-Guidelines.md) - DRAFT
 * [Batch import guidelines](https://github.com/DINA-Web/batch-import) - OLD?
 
-## Technology stack
+## Technical overview
 
 - Front-end using Ember.js
 - Back-end using different tools to create JSON-API -compatible RESTful API's. See [JSON-API guidelines](https://github.com/DINA-Web/guidelines) for how to apply the JSON-API-standard.
-- User management based on Keycloak.
-- Modularization using Docker. See Docker practices. [LINK]
-- Collection database using a open-source relational database (starting with MySQL) and [DINA collections data model](https://github.com/DINA-Web/dina-collections-data-model).
-- Taxonomy backend to be decided later, based on evaluations of different tools.
+- User management based on Keycloak, UI built with Ember.js.
+- Modularization using Docker. See [[Docker practices]].
+- Collection database using a open-source relational database (starting with MySQL) and the core of [DINA collections data model](https://github.com/DINA-Web/dina-collections-data-model).
+- Taxonomy backend to be decided later, based on evaluations of different tools, mainly GBIF checklistbank and ALA name matching tool.
 
 ## Technical details
 
@@ -29,6 +29,9 @@ Guidelines document both binding and recommended practices
    - Taxonomy normalized later
 - Recording revision history TBD @todo
 - Module failure policy TBD @todo
+- Deployment practices, to both testing and production environment @todo
+- Backups @todo
+- Guidelines to follow TBD @todo
 
 ## Technical documentation maintained elsewhere
 
