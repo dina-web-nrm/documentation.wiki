@@ -4,6 +4,6 @@ This manual of the DINA-Web collection management system contains:
 - [[User manual]] for collection managers
 - [[Technical manual]] for system administrators and developers
 
-Parts of the manual are work-in-progress or still awaiting final decisions, and marked as such.
+Parts of the manual are **work-in-progress** or still awaiting final decisions (**TBD**), and marked as such.
 
 Manual will be written in English. (Possible translations of stabilized documentation will be discussed later.)
