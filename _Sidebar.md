@@ -3,4 +3,6 @@
 - [[User Manual]]
 - [[Technical Manual]]
    - [[Account Management]]
+   - [[Collection Management]]
+   - [[Taxonomy Management]]
    - [[Docker Practices]]
