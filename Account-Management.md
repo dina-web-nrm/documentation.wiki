@@ -23,7 +23,7 @@ User that has not been approved by admin. Cannot login to DINA.
 
 ### 1. User account management
 
-Example of a diagram made with draw.io:
+Example of a diagram made with draw.io. Numbers referring to issues on Redmine.
 
 ![](https://github.com/DINA-Web/documentation/blob/master/charts/user-management-flow.png)
 
