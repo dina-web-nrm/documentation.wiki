@@ -2,4 +2,5 @@
 - [[Overview]]
 - [[User Manual]]
 - [[Technical Manual]]
-   - [[Account management]]
+   - [[Account Management]]
+   - [[Docker Practices]]
