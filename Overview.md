@@ -1,4 +1,4 @@
-**DRAFT**
+**WORK-IN-PROGRESS**
 
 This manual gives an overview of the DINA-Web collection management system. It will include things like
 
