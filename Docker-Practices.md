@@ -3,9 +3,11 @@
 Single repository that contains backend and frontend dockerized. For example, accounts-docker.
 
 **Pros:**
+- Simpler to set up (?)
 
 **Cons:**
-
+- Forces you to use Docker, or tweak the respository for other tools (?)
+- Messy file structure (?)
 
 # Method B: Separate repositories
 
@@ -15,7 +17,9 @@ Separate repositories for
 - Dockerized module, which pulls from back- and frontend repositories
 
 **Pros:**
+- Easier for someone to create a separate project (e.g. using Vagrant or Ansible), pull the source code, and not be distracted by the Docker-configuration
+- Clean file structure, separation of tools and service (?)
 
 **Cons:**
-
+- More complicated to set up (?)
 
