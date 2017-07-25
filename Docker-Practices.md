@@ -1,3 +1,14 @@
+# Modules run by Docker
+
+- Email server
+- User management
+    - Keycloak
+    - MySQL for Keycloak
+    - API
+    - Frontend UI (Ember)
+- Proxy for HTTPS
+- ...
+
 # Method A: Single repository
 
 Single repository that contains backend and frontend dockerized. For example, accounts-docker.
