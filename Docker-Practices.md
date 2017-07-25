@@ -34,3 +34,7 @@ Separate repositories for
 **Cons:**
 - More complicated to set up (?)
 
+# Setup
+
+A) Everything as Docker scripts, setup automatically
+B) Basic things as Docker scripts, setup manually using documented setup scripts
