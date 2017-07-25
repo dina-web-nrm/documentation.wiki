@@ -10,7 +10,10 @@ Account management system can be used to manage
 Keycloak user that has full access to all features on Keycloak. Not a DINA UI user (at least not yet).
 
 **Administrator**
-Can approve new users to DINA UI.
+Can approve new users to use DINA UI.
+
+**Collection/Organization administrator**
+WILL NOT BE IMPLEMENTED YET. Can approve new users to use a single collection/organization on the DINA UI.
 
 **Basic user**
 Approved by admin. Can login to DINA UI, to add and edit specimens.
