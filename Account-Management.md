@@ -30,3 +30,9 @@ Example of a diagram made with draw.io. Numbers referring to issues on Redmine.
 
 ![](https://github.com/DINA-Web/documentation/blob/master/charts/user-management-flow.png)
 
+## Password policy
+
+- 8-n characters
+- 1-n special character(s)
+- Can be same as previous password 
+
