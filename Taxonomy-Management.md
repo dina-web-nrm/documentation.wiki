@@ -1,8 +1,9 @@
 # Tools
 Possible tools to build on:
 
-- GBIF Checklistbank
-- ALA name matching tool
+- GBIF Checklistbank https://github.com/gbif/checklistbank
+- ALA name matching tool https://github.com/AtlasOfLivingAustralia/ala-name-matching
+- Taxonworks (to be evaluated later) http://taxonworks.org/
 
 # Specifications
 
