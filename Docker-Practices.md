@@ -9,7 +9,13 @@
 - Proxy for HTTPS
 - ...
 
-# Method A: Single repository
+# Setup methods
+
+A) Everything as Docker scripts, setup automatically
+B) Basic things as Docker scripts, setup manually using documented setup scripts
+C) No Docker, only manual setup. (Might be suitable for temporary or internal tools)
+
+## Method A: Single repository
 
 Single repository that contains backend and frontend dockerized. For example, accounts-docker.
 
@@ -20,7 +26,7 @@ Single repository that contains backend and frontend dockerized. For example, ac
 - Forces you to use Docker, or tweak the respository for other tools (?)
 - Messy file structure (?)
 
-# Method B: Separate repositories
+## Method B: Separate repositories
 
 Separate repositories for
 - Backend
@@ -34,7 +40,8 @@ Separate repositories for
 **Cons:**
 - More complicated to set up (?)
 
-# Setup
+## Method X)
 
-A) Everything as Docker scripts, setup automatically
-B) Basic things as Docker scripts, setup manually using documented setup scripts
+Basic application set-up locally, backend services (API's, databases) as Docker containers.
+
+This method is used temporarilty for User management module development.
