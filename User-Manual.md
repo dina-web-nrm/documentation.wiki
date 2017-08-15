@@ -9,12 +9,12 @@ DINA is accessible at YYY
 DINA-Web is accessible only to authorized museum personnel. In order to get access to DINA, do the following:
 
 - Contact your department's DINA liaison (see below), asking access to DINA. The liaison will get a username for you.
-- When you receive an email verification link by email, click the link and select a password.
-- After this is done, you can log in to DINA-Web at YYY
+- When you receive an email notification from DINA, click the link and select a password for yourself.
+- After this is done, you can log in to DINA-Web at **YYY**
 
 ### Liaison persons:
 
-- NRM, Zoology department: Jane Placeholder, jane.placeholder(at)example.se
+- NRM, Zoology department: **Jane Placeholder, jane.placeholder(at)example.se**
 
 
 ## Manual for liaisons
@@ -23,7 +23,7 @@ DINA-Web is accessible only to authorized museum personnel. In order to get acce
 
 Every department that uses DINA has a liaison person, who controls who can access DINA from their department. 
 
-**When someone needs access to DINA**, send the following information to DINA administrators at admin(at)dina-project.net
+**When someone needs access to DINA**, send the following information to DINA administrators at **admin(at)dina-project.net**
 
 - First name, last name and email address
 - Department the person works at
