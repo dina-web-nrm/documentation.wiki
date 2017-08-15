@@ -31,3 +31,5 @@ Every department that uses DINA has a liaison person, who controls who can acces
 - For non-permanent personnel, a contact person working at the department
 
 **When a user's access to DINA should be revoked**, contact DINA administrator. Liaison has the responsibility to do this when the user's work contract ends. 
+
+Later liaisons are given tools to create and revoke users on their own.
