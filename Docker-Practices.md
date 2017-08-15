@@ -11,9 +11,9 @@
 
 # Setup methods
 
-A) Everything as Docker scripts, setup automatically
-B) Basic things as Docker scripts, setup manually using documented setup scripts
-C) No Docker, only manual setup. (Might be suitable for temporary or internal tools)
+1. Everything as Docker scripts, setup automatically
+2. Basic things as Docker scripts, setup manually using documented setup scripts
+3. No Docker, only manual setup. (Might be suitable for temporary or internal tools)
 
 ## Method A: Single repository
 
