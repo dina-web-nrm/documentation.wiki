@@ -12,8 +12,9 @@ DINA-Web is accessible only to authorized museum personnel. In order to get acce
 - When you receive an email verification link by email, click the link and select a password.
 - After this is done, you can log in to DINA-Web at YYY
 
-Liaison persons:
-- NRM, Zoology department: N.N., email example(at)example.se
+### Liaison persons:
+
+- NRM, Zoology department: Jane Placeholder, jane.placeholder(at)example.se
 
 
 ## Manual for liaisons
