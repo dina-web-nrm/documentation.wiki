@@ -4,7 +4,7 @@ This user manual will describe how to use the DINA-Web collection management sys
 
 DINA-WEB is accessible at YYY
 
-==Logging in==
+## Logging in
 
 DINA-Web is accessible only to authorized museum personnel. In order to get access to DINA, do the following:
 
