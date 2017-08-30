@@ -4,6 +4,6 @@
 - [[Technical Manual]]
    - [[Account Management]]
    - [[Collection Management]]
-   - [[DINA Data model]]
+   - [[DINA collections data model]]
    - [[Taxonomy Management]]
    - [[Docker Practices]]
