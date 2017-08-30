@@ -1,1 +1,0 @@
-* [DINA collections entities and attributes](https://www.dina-project.net/wiki/DINA_collections_entities_and_attributes)
