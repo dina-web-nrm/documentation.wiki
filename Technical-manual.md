@@ -1,5 +1,28 @@
 This technical manual describes the technical side of DINA-Web and its modules, as well as decisions, plans and operating instructions. Many of the [repositories](https://github.com/DINA-Web) also contain technical details. 
 
+## Repositories
+
+All repositories are on [Github](https://github.com/DINA-Web). Not all of them are in active use.
+
+The most important repositories are:
+
+* [Documentation](https://github.com/DINA-Web/documentation)
+* Collections management module
+   * [Collections UI](https://github.com/DINA-Web/collections-ui)
+   * [Collections API](https://github.com/DINA-Web/collections-api)
+   * Dockerized collections management module?
+* Data model
+   * [DINA collections data model](https://github.com/DINA-Web/dina-collections-data-model)
+   * [DINA collections data model use cases](https://github.com/DINA-Web/dina-collections-data-model-use-cases)
+* User management module (aka Accounts management module)
+   * [User management Keycloak](https://github.com/idali0226/user-management-keycloak) - under idali0226
+   * [Accounts Docker](https://github.com/DINA-Web/accounts-docker)
+* Taxonomy management module
+   * [Classifications API](https://github.com/DINA-Web/classifications-api)
+* [seqdb Docker](https://github.com/DINA-Web/seqdb-docker)
+* [Guidelines](https://github.com/DINA-Web/guidelines)
+* [Proxy Docker](https://github.com/DINA-Web/proxy-docker)
+
 ## Guidelines
 
 Guidelines document both binding and recommended practices
