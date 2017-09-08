@@ -35,6 +35,8 @@ Note that part of the documentation is on the [Redmine wiki](https://support.din
 
 ### Guidelines
 
+Guidelines provide recommendations and best practices on how to build the DINA system in a consistent manner.
+
 * **[Guidelines repository, issue-31 branch](https://github.com/DINA-Web/guidelines/tree/issue-31)** - UPDATED CONTINUOUSLY
 * [Licensing guidelines](https://dina-web.net/licensing.html) - DRAFT?
 * [Batch import guidelines](https://github.com/DINA-Web/batch-import) - OLD?
