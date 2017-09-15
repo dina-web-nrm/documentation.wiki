@@ -1,3 +1,5 @@
+See development guidelines branch issue-31 for discussion: https://github.com/DINA-Web/guidelines/blob/issue-31/DINA-Web-Development-Guidelines.md
+
 # Modules run by Docker
 
 - Email server
