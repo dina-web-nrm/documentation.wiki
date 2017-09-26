@@ -14,6 +14,6 @@ Editor: Person editing the data. There can be several editors, but only one at a
 
 Collector: Person(s) who collected the specimen.
 
-Main collector: Main collectior, who gave field id to the specimen? (Is this needed? Important in some Finnish collections.)
+Main collector: Main collector, who gave field id to the specimen? (Is this needed? Important in some Finnish collections.)
 
 Determiner: Person(s) who determined the specimen. Associated with a specific determination. 
