@@ -1,4 +1,4 @@
-**WORK-IN-PROGRESS**
+**<span style="color: #d00;">WORK-IN-PROGRESS: NEW PROJECT PLAN IS IN THE PROCESS OF BEING FORMALLY ACCEPTED.</span>**
 
 This manual gives an overview of the DINA-Web collection management system. It will include things like
 
