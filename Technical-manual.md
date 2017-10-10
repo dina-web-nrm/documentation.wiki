@@ -52,3 +52,9 @@ Guidelines provide recommendations and best practices on how to build the DINA s
    - Start with mostly free-text data fields, move into more normalized structure later if needed. See [DINA collections data model](https://github.com/DINA-Web/dina-collections-data-model) for details.
    - Core collection units normalized (collected/catalogued/identified etc. units)
 - Taxonomy backend to be decided later, based on evaluations of different tools, mainly GBIF checklistbank and ALA name matching tool.
+
+## Todo / to add
+
+- Module failure policy TBD @todo
+- Deployment practices, to both testing and production environment @todo
+- Backups @todo
