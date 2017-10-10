@@ -8,18 +8,18 @@ The most important repositories are:
 
 * [Documentation](https://github.com/DINA-Web/documentation)
 * [Guidelines](https://github.com/DINA-Web/guidelines)
-* Data model
+* Collections management module
+   * Repository to be added
    * [DINA collections data model](https://github.com/DINA-Web/dina-collections-data-model)
    * [DINA collections data model use cases](https://github.com/DINA-Web/dina-collections-data-model-use-cases)
-* User management module (aka Accounts management module)
-   * [User management Keycloak](https://github.com/idali0226/user-management-keycloak) - under idali0226
-   * [Accounts Docker](https://github.com/DINA-Web/accounts-docker)
-* Taxonomy management module
+* Acccounts management module (aka User management module)
+   * [Accounts Docker](https://github.com/DINA-Web/accounts-docker) - development branch
+* Taxonomy module
    * [Classifications API](https://github.com/DINA-Web/classifications-api)
 * [seqdb Docker](https://github.com/DINA-Web/seqdb-docker)
 * [Proxy Docker](https://github.com/DINA-Web/proxy-docker)
 
-The old beta collection management module consists of these repositories:
+Old beta collection management module consists of these repositories:
 
 * [Collections UI](https://github.com/DINA-Web/collections-ui)
 * [Collections API](https://github.com/DINA-Web/collections-api)
@@ -36,10 +36,6 @@ Guidelines provide recommendations and best practices on how to build the DINA s
 * **[Guidelines repository, issue-31 branch](https://github.com/DINA-Web/guidelines)** - UPDATED CONTINUOUSLY
 * [Licensing guidelines](https://dina-web.net/licensing.html) - DRAFT
 * [Batch import guidelines](https://github.com/DINA-Web/batch-import) - OLD
-
-- Module failure policy TBD @todo
-- Deployment practices, to both testing and production environment @todo
-- Backups @todo
 
 ### Technical documentation elsewhere
 
