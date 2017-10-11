@@ -4,7 +4,7 @@
 
 * [Main repository](https://github.com/DINA-Web/dina-collections-data-model)
 * [Use cases -repository](https://github.com/DINA-Web/dina-collections-data-model-use-cases)
-* [Entities and attributes on the Wiki](https://www.dina-project.net/wiki/DINA_collections_entities_and_attributes) - Work in progress, "official" terms will be included in the above data model -repository.
+* [Entities and attributes on the Wiki](https://www.dina-project.net/wiki/Collections_terms) - Work in progress, "official" terms will be included in the above data model -repository.
 * Data model documentation - COMING SOON
 
 ## Notes
