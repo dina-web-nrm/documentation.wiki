@@ -34,7 +34,11 @@ From  `env/.envapi` file:
 
 **Note**: Subsequent startups ignore settings for master username & password, Keycloak URL, realm and users. If these have to be changed, that has to be done through the Keyclocak admin console.
 
+## Authentication process
 
+The JSON-API accesses the Keycloak API authenticating itself with the master username and password, e.g. when creating a new user account when user self-registrates.
+
+When the user logs in to Accounts module, Ember sends the login info to Keycloak API and recives a token, which is personal for the user. Then the token is used by Ember to access the JSON-API, which passes it to Keycloak API for authorization.
 
 TODO the repo
 - Remove sso-init
