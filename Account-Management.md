@@ -63,12 +63,6 @@ The JSON-API accesses the Keycloak API authenticating itself with the master use
 
 When the user logs in to Accounts module, Ember sends the login info to Keycloak API and recives a token, which is personal for the user. Then the token is used by Ember to access the JSON-API, which passes it to Keycloak API for authorization.
 
-TODO the repo
-- Remove sso-init
-- Commend docker-sompose services
-- Add instructions on new ember env var
-- Commend PR 12
-
 ## User flow 
 
 ### 1. User account management
