@@ -10,21 +10,26 @@ Other modules in development should do login/logout through the Keycloak Alpha i
 
 ## User types/roles
 
+**Keycloak master user**
+Highest user level in Keycloak, can create and edit the DINA realm.
+
 **Superuser** (= Sysadmin) 
-Keycloak user that has full access to all features on Keycloak. Not a DINA UI user (at least not yet).
+Keycloak user that has full access to all features on the DINA realm on Keycloak. Not a DINA UI user (at least not yet).
 
 **Administrator**
-Can approve new users to use DINA UI.
-
-TO BE DONE LATER, IF EVER: **Collection/Organization administrator**
-Can approve new users to use a single collection/organization on the DINA UI.
+Can approve new basic users.
 
 **Basic user**
-Approved by admin. Can login to DINA UI, to add and edit specimens.
+Approved by admin. Can login to DINA collections module to add and edit specimens.
 Since there are not yet multiple collections, there's no need of managing rights per collection.
 
 **Unapproved user**
 User that has not been approved by admin. Cannot login to DINA.
+
+**Collection/Organization administrator** (TO BE DONE LATER)
+Can approve new users to use a single collection/organization on the DINA collections module.
+
+
 
 ## User flow 
 
