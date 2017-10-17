@@ -8,6 +8,30 @@ Currently (10/2017) the Account management module can handle
 
 Other modules in development should do login/logout through the Keycloak Alpha instance at https://alpha-sso.dina-project.net The user accounts on this instance can be wiped nightly, so if stable accounts are needed, they have to be added to the deployment script (or other solutions discussed).
 
+## Module setup documentation
+
+Accounts module is set up as multiple Docker containers (=multi.-container application) which are set up using docker compose. Build and startup processes are managed by Makefiles. All of these are included in the [Accounts repository](https://github.com/DINA-Web/accounts-docker). 
+
+The application consists of following parts
+
+- **UI**: JavaScript/Ember UI
+- **JSON-API**: Wrapper API for Keycloak API written in Java/Wildfly
+- **Keycloak**: The Keycloak service including UI and API
+- **MySQL**: database for Keycloak
+
+When the application is started for the first time (using 'docker-compose up' or 'make up'), the 
+
+
+
+TODO the repo
+- Remove sso-init
+- Commend docker-sompose services
+- Add instructions on new ember env var
+- Commend PR 12
+
+
+
+
 ## User types/roles
 
 **Keycloak master user**
