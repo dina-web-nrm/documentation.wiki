@@ -19,7 +19,20 @@ The application consists of following parts
 - **Keycloak**: The Keycloak service including UI and API
 - **MySQL**: database for Keycloak
 
-When the application is started for the first time (using 'docker-compose up' or 'make up'), the 
+When the application is started for the first time (using 'docker-compose up' or 'make up'), the API sets up following Keycloak configuration:
+
+From .env/envaccounts file:
+- Keycloak master UI and password
+- Keycloak URL
+
+From  `env/.envapi` file:
+- 'dina' realm
+- Email server settings
+- Password policy
+- UI URL (e.g. for CORS settings) and JSON-API URL
+- superadmin, admin and example basic users (username/email, password, first name, last name)
+
+**Note**: Subsequent startups ignore settings for master username & password, Keycloak URL, realm and users. If these have to be changed, that has to be done through the Keyclocak admin console.
 
 
 
