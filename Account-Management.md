@@ -59,11 +59,16 @@ From  `env/.envapi` file:
 
 ## Authentication process
 
-The JSON-API accesses the Keycloak API authenticating itself with the master username and password, e.g. when creating a new user account when user self-registrates.
+When a user self-registrates, the JSON-API accesses the Keycloak API authenticating itself with the master username and password. 
 
-When the user logs in to Accounts module, Ember sends the login info to Keycloak API and recives a token, which is personal for the user. Then the token is used by Ember to access the JSON-API, which passes it to Keycloak API for authorization.
+When the user logs in to Accounts module, JSON-API sends the login info to Keycloak API and recives a token, which is personal for the user. Then the token is used by Ember to access the JSON-API, which passes it to Keycloak API for authorization.
 
-Other modules are supposed to have their own login systems, which authenticate the user using accounts module JSON-API, get a token in response, and then use that token to authorize the user to use the module API.
+**Other modules** are supposed to have their own login systems, which authenticate the user using accounts module JSON-API directly (Keycloak acting as a centralized authentication service), get a token in response, and then use that token to authorize the user to use the module API.
+
+If the modules need persistent user information (that is not cleared on nightly), options to do this are:
+1) Set the alpha or beta Accounts module to persist data
+1) Set the user information to Accounts module setup system
+1) Use their own or centralized standalone Keycloak instance, which persists data
 
 ## User flow 
 
