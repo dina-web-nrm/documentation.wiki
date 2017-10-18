@@ -42,7 +42,7 @@ The application consists of following parts
 - **Keycloak**: The Keycloak service including UI and API
 - **MySQL**: database for Keycloak
 
-When the application is started for the first time (using 'docker-compose up' or 'make up'), the API sets up following Keycloak configuration:
+When the application is started for the first time (using 'docker-compose up' or 'make up'), the JSON-API sets up following Keycloak configuration:
 
 From `env/.envaccounts` file:
 - Keycloak master UI and password
