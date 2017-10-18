@@ -65,8 +65,8 @@ When the user logs in to Accounts module, JSON-API sends the login info to Keycl
 
 **Other modules** are supposed to have their own login systems, which authenticate the user using accounts module JSON-API directly (Keycloak acting as a centralized authentication service), get a token in response, and then use that token to authorize the user to use the module API.
 
-If the modules need persistent user information (that is not cleared on nightly), options to do this are:
-1) Set the alpha or beta Accounts module to persist data
+Other modules need persistent at least some information on Keycloak (at least client and URL for CORS), options to do this are:
+1) Set the alpha or beta Accounts module to persist data (how to manage changes vs. peristence?)
 1) Set the user information to Accounts module setup system
 1) Use their own or centralized standalone Keycloak instance, which persists data
 
