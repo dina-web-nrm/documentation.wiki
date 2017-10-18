@@ -44,7 +44,7 @@ The application consists of following parts
 
 When the application is started for the first time (using 'docker-compose up' or 'make up'), the API sets up following Keycloak configuration:
 
-From .env/envaccounts file:
+From `env/.envaccounts` file:
 - Keycloak master UI and password
 - Keycloak URL
 
@@ -62,6 +62,8 @@ From  `env/.envapi` file:
 The JSON-API accesses the Keycloak API authenticating itself with the master username and password, e.g. when creating a new user account when user self-registrates.
 
 When the user logs in to Accounts module, Ember sends the login info to Keycloak API and recives a token, which is personal for the user. Then the token is used by Ember to access the JSON-API, which passes it to Keycloak API for authorization.
+
+Other modules are supposed to have their own login systems, which authenticate the user using accounts module JSON-API, get a token in response, and then use that token to authorize the user to use the module API.
 
 ## User flow 
 
