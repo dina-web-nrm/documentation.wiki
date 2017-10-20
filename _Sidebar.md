@@ -2,7 +2,7 @@
 - [[Overview]]
 - [[User Manual]]
 - [[Technical Manual]]
-   - [[Overview]]
+   - [[Technology overview]]
    - [[Account Management]]
    - [[Collection Management]]
    - [[DINA collections data model]]
