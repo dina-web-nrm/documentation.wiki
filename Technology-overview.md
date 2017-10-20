@@ -13,6 +13,9 @@ MySQL
 - Accounts module Keycloak database
 - Collections module database
 
+Liquibase
+- Tracking & versioning database changes
+
 Keycloak
 - Account & user management
 
@@ -47,6 +50,14 @@ Ember.js
 React + Redux
 - Collections module
 - Includes tools for managing development & builds, e.g. Webpack, Grunt?
+
+Semantic UI
+- Collections module
+
+Bootstrap
+- Accounts module
+
+Storybook
 
 ## Supporting tools
 
