@@ -33,7 +33,7 @@ Note that part of the documentation is on the [Redmine wiki](https://support.din
 
 Guidelines provide recommendations and best practices on how to build the DINA system in a consistent manner.
 
-* **[Guidelines repository, issue-31 branch](https://github.com/DINA-Web/guidelines)** - UPDATED CONTINUOUSLY
+* **[Guidelines repository](https://github.com/DINA-Web/guidelines)** - UPDATED CONTINUOUSLY
 * [Licensing guidelines](https://dina-web.net/licensing.html) - DRAFT
 * [Batch import guidelines](https://github.com/DINA-Web/batch-import) - OLD
 
@@ -44,17 +44,61 @@ Guidelines provide recommendations and best practices on how to build the DINA s
 
 ## Technical overview
 
-- Front-end using Ember.js (Account management module)
-- Back-end using different tools to create JSON-API -compatible RESTful API's. See [JSON-API guidelines](https://github.com/DINA-Web/guidelines) for how to apply the JSON-API-standard.
-- User management based on Keycloak, UI built with Ember.js.
-- Services run using Docker. See [[Docker practices]].
-- Collection database using a open-source relational database (starting with MySQL) and the core of [DINA collections data model](https://github.com/DINA-Web/dina-collections-data-model).
-   - Start with mostly free-text data fields, move into more normalized structure later if needed. See [DINA collections data model](https://github.com/DINA-Web/dina-collections-data-model) for details.
-   - Core collection units normalized (collected/catalogued/identified etc. units)
-- Taxonomy backend to be decided later, based on evaluations of different tools, mainly GBIF checklistbank and ALA name matching tool.
+### Backend
 
-## Todo / to add
+Docker
+- Virtualization of some services
+- Use mostly docker-compose to manage containers
 
-- Module failure policy TBD @todo
-- Deployment practices, to both testing and production environment @todo
-- Backups @todo
+MySQL
+- Accounts module Keycloak database
+- Collections module database
+
+Keycloak
+- Account & user management
+
+Java
+- Most backend developmemt
+
+Wildfly
+- Most backend development
+
+JUnit?
+- Testing
+
+Nginx
+- Web servers
+- Proxy servers
+
+JSON-API
+- Standard for basic features for web services (e.g. using verbs, basic response structure, pagination, sorting).
+- May be deviated from if third-party tool has other kind of stable and restful API (= no need to wrap everything)
+
+Blueprint API and JSON Schema
+- Documenting and validating API's
+
+### Frontend
+
+JavaScript
+- Including Node.js & NPM
+
+Ember.js
+- Accounts module UI
+
+React + Redux
+- Collections module
+- Includes tools for managing development & builds, e.g. Webpack, Grunt?
+
+### Supporting tools
+
+Git & Github
+
+Travis CI
+- Continuous integration and testing
+
+### Possible tools **TBD**
+
+Taxonomy tools
+- GBIF Checklistbank
+- ALA name matching tool
+- Taxonworks
