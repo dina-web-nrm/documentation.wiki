@@ -9,9 +9,11 @@ The most important repositories are:
 * [Documentation](https://github.com/DINA-Web/documentation)
 * [Guidelines](https://github.com/DINA-Web/guidelines)
 * Collections management module
-   * Repository to be added
+   * [Frontend UI for collections](https://github.com/DINA-Web/dina-collections-ui)
+   * [Backend API for collections](https://github.com/DINA-Web/collections)
    * [DINA collections data model](https://github.com/DINA-Web/dina-collections-data-model)
    * [DINA collections data model use cases](https://github.com/DINA-Web/dina-collections-data-model-use-cases)
+   * [DINA Semantic UI](https://github.com/DINA-Web/dina-semantic-ui)
 * Acccounts management module (aka User management module)
    * [Accounts Docker](https://github.com/DINA-Web/accounts-docker) - development branch
 * Taxonomy module
