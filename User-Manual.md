@@ -1,8 +1,10 @@
 > Writing this user manual, see https://english.stackexchange.com/a/295497
 
-This user manual will describe how to use the DINA collection management system.
+This user manual will describe how to use the DINA-Web collection management system.
 
-DINA-Web Collections manager is accessible at https://alpha-cm.dina-web.net
+- **(Collections manager, alpha testing version)[https://alpha-cm.dina-web.net]**
+- (Mock data version)[https://alpha-cm-mock.dina-web.net]
+- (Style guide)[https://alpha-style.dina-web.net] 
 
 ## Logging in
 
