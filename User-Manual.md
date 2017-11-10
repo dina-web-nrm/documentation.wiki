@@ -19,7 +19,7 @@ DINA-Web is accessible only to authorized museum personnel. In order to get acce
 
 ## Manual for liaisons
 
-(move this to separate page?)
+**This is to be updated to match new UI. Move this to separate page?**
 
 Every department that uses DINA has a liaison person, who controls who can access DINA from their department. 
 
