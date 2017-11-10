@@ -2,7 +2,7 @@
 
 This user manual will describe how to use the DINA collection management system.
 
-DINA is accessible at YYY
+DINA-Web Collections manager is accessible at https://alpha-cm.dina-web.net
 
 ## Logging in
 
