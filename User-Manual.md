@@ -2,7 +2,9 @@
 
 This user manual will describe how to use the DINA-Web collection management system.
 
-- **[Collections manager, alpha testing version](https://alpha-cm.dina-web.net)**
+## Addresses
+
+- **[Collections manager, alpha testing version: https://alpha-cm.dina-web.net](https://alpha-cm.dina-web.net)**
 - [Mock data version](https://alpha-cm-mock.dina-web.net)
 - [Style guide](https://alpha-style.dina-web.net)
 
@@ -10,16 +12,12 @@ This user manual will describe how to use the DINA-Web collection management sys
 
 DINA-Web is accessible only to authorized museum personnel. In order to get access to DINA, do the following:
 
-- Contact your department's DINA liaison (see below), asking access to DINA. The liaison will get a username for you.
-- When you receive an email notification from DINA, click the link and select a password for yourself.
-- After this is done, you can log in to DINA-Web at **YYY**
-
-### Liaison persons:
-
-- NRM, Zoology department: **Jane Placeholder, jane.placeholder(at)example.se**
+- Contact the DINA administrator (team(at)mail.dina-web.net) or Mikko Heikkinen (firstname.lastname@nrm.se), asking access to DINA-Web.
+- You will receive an username and password for signing in. Sign in on the address shown above.
+- When you log in for the first time, you have to change your password.
 
 
-## Manual for liaisons
+## Instructions for administrators
 
 **This is to be updated to match new UI. Move this to separate page?**
 
