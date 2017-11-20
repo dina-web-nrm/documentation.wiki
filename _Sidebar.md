@@ -1,6 +1,7 @@
 - [[Home]]
 - [[Overview]]
 - [[User Manual]]
+   - [[Liaison Manual]]
 - [[Technical Manual]]
    - [[Technology overview]]
    - [[Account Management]]
