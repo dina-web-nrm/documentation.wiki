@@ -2,6 +2,12 @@
 
 # Using Git and Github (checklist)
 
+The aim of this workflow is to 
+
+- Reduce bugs in conflict situations
+- Keep the commit history clean
+- Spread knowledge and increase code quality through reviews
+
 **Developer**
 
 - Make a new branch, name it {developerFirstName}/{descriptive-branch-name}
