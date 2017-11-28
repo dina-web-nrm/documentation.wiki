@@ -8,10 +8,9 @@ The aim of this workflow is to
 - Keep the commit history clean
 - Spread knowledge and increase code quality through reviews
 
-**Developer**
+**Development**
 
-- Make a new branch, name it {developerFirstName}/{descriptive-branch-name}
-   - Pull and switch to that branch
+- Make a new branch from latest master and name it `{developerFirstName}/{descriptive-branch-name}` e.g. `anton/fix-catalog-number-validation`
 - Do development
 - Test (manual and/or automatic)
 - Commit changes to that branch
@@ -21,18 +20,18 @@ The aim of this workflow is to
 - Push to Github
 - Do a merge request (= pull request)
    - Do this on github, add comment describing what you did if needed
-   - Check that Travis tests are passing
-      - If not, fix these and... (WHAT?)
    - Assign to someone to review
    - Notify reviewer on Slack 
 
-**Reviewer**
+**Review**
 - Review with a focus on architecture, bugs and naming improvements. 
-- Add comments and requests changes as needed.
-   - Developer makes imporovements as new commits, naming the commit with "fixup! {old commit message}"
-   - Developer squashes commits (HOW?)
+- Add comments and request changes as needed. If no changes needed, jump to step "Merge to master"
+   - Developer makes improvements as new commits, naming the commit with "fixup! {old commit message}"
    - Developer notifies reviewer again
-- Rebase (WHO, HOW?)
-   - `git pull` & `git rebase -i master`
-- Merge to master
+   - Reviewer comments or approves and notifies developer
+- Developer rebases branch to fixup change commits (the Developer also needs to rebase if some other branch is merged into master during the review)
+   - Pull latest master
+   - Rebase branch on master: `git rebase -i master` (optionally add the `--autosquash` option to automatically fixup commits prefixed with `fixup! {old commit name}`
+   - If the rebase resulted in changes in the history, the remote branch can only be updated with a force push (add the `-f` flag to the push command). If someone else has a local version of that branch and wants to get the force pushed version, they need to do a hard reset of their branch against the origin: `git reset --hard origin/{full-branch-name}`. NOTE: This will remove any local changes you have in that branch!
+- Merge to master (in repos with Travis CI setup, this is only possible if the checks are passing and they always should, before merging)
 - Delete branch when merge is successful
