@@ -20,6 +20,7 @@ Manual will be written in English. (Possible translations of stabilized document
 This contains all services related to DINA. Please see the [User Manual] for links only to regular user interface.
 
 * Collections manager: https://alpha-cm.dina-web.net/login
+   * Mockup data version: https://alpha-cm-mock.dina-web.net/login
 * Style guide: https://alpha-style.dina-web.net/
 * API schema and documentation: https://alpha-api-docs.dina-web.net/
 * Keycloak account management console: https://alpha-keycloak.dina-web.net
