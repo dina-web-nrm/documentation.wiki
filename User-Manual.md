@@ -6,7 +6,6 @@ This user manual will describe how to use the DINA-Web collection management sys
 
 - **[Collections manager, alpha testing version: https://alpha-cm.dina-web.net](https://alpha-cm.dina-web.net)**
 - [Mock data version](https://alpha-cm-mock.dina-web.net)
-- [Style guide](https://alpha-style.dina-web.net)
 
 ## Starting to use DINA
 
