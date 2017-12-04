@@ -1,13 +1,11 @@
-This manual of the DINA-Web collection management system contains:
+The DINA-project aims to create a collection management system for natural history museums. This manual contains:
 
-- [[Overview]] of the goals, principles and decisions
-- [[User manual]] for collection managers
-- [[Technical manual]] for system administrators and developers
-- [[Development manual]]
+- ## [[Overview]] of the project goals, principles and decisions
+- ## [[User manual]] for users of the system
+- ## [[Technical manual]] for system administrators and developers
+- ## [[Development manual]] for developers
 
 Parts of the manual are **work-in-progress** or still awaiting final decisions (**TBD**).
-
-Manual will be written in English. (Possible translations of stabilized documentation will be discussed later.)
 
 # Project status
 
