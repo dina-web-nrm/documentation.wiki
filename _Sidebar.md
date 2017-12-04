@@ -9,3 +9,4 @@
    - [[DINA collections data model]]
    - [[Taxonomy Management]]
    - [[Docker Practices]]
+- [[Development manual]]
