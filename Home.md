@@ -15,7 +15,22 @@ Parts of the manual are **work-in-progress** or still awaiting final decisions (
 
 # Services
 
-This contains all services related to DINA. Please see the [User Manual] for links only to regular user interface.
+This contains services related to DINA. Please see the [User Manual] for links only to regular collection management user interfaces.
+
+## Production services
+
+* Naturalist - Biodiversity explorer: https://dina-web.net/naturalist
+* Loan request form: https://dina-web.net/loan
+   * Loan request admin interface: https://dina-web.net/loan-admin
+* Inventory Client: https://dina-web.net/inventory
+* Svenska DNA-nyckeln: https://dina-web.net/dnakey
+* Naturarv - search portal for natural history collections in Sweden: https://dina-web.net/naturarv
+
+## Beta: biweekly testing version
+
+* (later)
+
+## Alpha: nightly testing version
 
 * Collections manager: https://alpha-cm.dina-web.net/login
    * Mockup data version: https://alpha-cm-mock.dina-web.net/login
