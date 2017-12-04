@@ -1,5 +1,11 @@
 **<span style="color: #dd0000;">WORK-IN-PROGRESS: NEW PROJECT PLAN IS IN THE PROCESS OF BEING FORMALLY ACCEPTED.</span>**
 
+The DINA-project aims to create a collection management system for natural history museums. The project operates on three levels:
+
+1) DINA-IRIS for creating a system for the Swedish Museum of Natural History (NRM).
+2) DINA-SE for creating a system for Swedish natural history museums.
+3) DINA internationalö for creating a system whcih could be used by any natural history museum around the world.
+
 This manual gives an overview of the DINA-Web collection management system. It will include things like
 
 - Goals of the system
