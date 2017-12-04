@@ -9,6 +9,7 @@ Note that part of the documentation is on the [Redmine wiki](https://support.din
 
 Guidelines provide recommendations and best practices on how to build the DINA system in a consistent manner.
 
+* [Development manual] - practical guidelines in this wiki
 * [Guidelines](https://github.com/DINA-Web/guidelines)
    * [Guidelines repository](https://github.com/DINA-Web/guidelines)** - UPDATED CONTINUOUSLY, PARTLY OUTDATED
    * [Licensing guidelines](https://dina-web.net/licensing.html) - DRAFT
