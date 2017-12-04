@@ -4,7 +4,7 @@ This technical manual describes the technical side of DINA-Web and its modules. 
 
 Note that part of the documentation is on the [Redmine wiki](https://support.dina-web.net/projects/dina-web-collection-management-system/wiki/Wiki) and not public.
 
-* [Documentation](https://github.com/DINA-Web/documentation)
+* [Documentation](https://github.com/DINA-Web/documentation/wiki) - this wiki
 
 Guidelines provide recommendations and best practices on how to build the DINA system in a consistent manner.
 
