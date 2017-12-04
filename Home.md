@@ -15,7 +15,7 @@ Parts of the manual are **work-in-progress** or still awaiting final decisions (
 
 # Services
 
-This contains services related to DINA. Please see the [User Manual] for links only to regular collection management user interfaces.
+This contains services related to DINA. Please see the [[User Manual]] for links only to regular collection management user interfaces.
 
 ## Production services
 
