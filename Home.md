@@ -38,3 +38,7 @@ This contains services related to DINA. Please see the [[User Manual]] for links
 * API schema and documentation: https://alpha-api-docs.dina-web.net/
 * Keycloak account management console: https://alpha-keycloak.dina-web.net
 * Slim-Taxonomy mockup API: https://alpha-slim-taxonomy.dina-web.net
+
+## Archived
+
+* Old collections manager: https://archive-cm.dina-web.net/
