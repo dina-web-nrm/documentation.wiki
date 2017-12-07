@@ -45,10 +45,13 @@ This contains services related to DINA. Please see the [[User Manual]] for links
 
 ## Tools for development and support
 
-* Redmine support and task management system (login required): https://support.dina-web.net/
-* Redmine roadmap (login required): https://roadmap.dina-project.net/
+*Using these require username/permissions.*
+
+* Redmine support and task management system and internal documentation: https://support.dina-web.net/
+* Redmine roadmap: https://roadmap.dina-project.net/
 * Slack chat channels: 
    * DINA team at NRM: https://dina-web.slack.com
    * DINA international: https://dina-rc.slack.com 
 * Github: https://github.com/DINA-Web
+* Google Docs
 
