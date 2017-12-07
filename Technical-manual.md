@@ -1,6 +1,7 @@
-This technical manual describes the technical side of DINA-Web and its modules. Many of the [repositories](https://github.com/DINA-Web) also contain technical details, e.g. installation instructions. 
+This technical manual describes the technical side of DINA-Web and its modules.
 
-**See home page for [links to module user interfaces](https://github.com/DINA-Web/documentation/wiki).**
+* [All repositories on Github](https://github.com/DINA-Web) - many of these contain detailed installation instructions
+* See home page for [links to module user interfaces](https://github.com/DINA-Web/documentation/wiki).
 
 ## Documentation and guidelines
 
