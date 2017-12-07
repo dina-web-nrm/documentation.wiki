@@ -6,7 +6,7 @@ News about DINA progress. Later these will be published on Vega also.
 
 ## 2017-12-07
 
-** Happened during last month **
+### Happened during last month
 
 New front-end developers Anton and Fredrik started working at NRM in early November. We started building **Collections manager module**, which will become the tool for museum employees to do core collection management and curatorial work. The biggest task has been setting up a new system for developing the module. In technical terms, we are using React and Redux on the frontend and using Java-based API and MySQL database on the backend. Thre's also an automated process for testing the system (to make sure there are no srious programming errors) and for deploying the new version to NRM's servers.
 
@@ -21,7 +21,7 @@ The Alpha version contains basic form for recording mammal specimen data, specif
 
 There's also a very basic first version of a search form. Users are also able to change the language of the user interface between English and Swedish, thogh many Swedish translations are still missing.
 
-** Next we are going to do **
+### Next we are going to do
 
 The goal is to build the mammal specimen record form to such a stage that meaningful testing by end users from the mammal collection is possible. This includes working on:
 
