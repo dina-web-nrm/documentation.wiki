@@ -8,7 +8,7 @@ News about DINA progress. Later these will be published on Vega also.
 
 ### Happened during last month
 
-New front-end developers Anton and Fredrik started working at NRM in early November. We started building **Collections manager module**, which will become the tool for museum employees to do core collection management and curatorial work. The biggest task has been setting up a new system for developing the module. In technical terms, we are using React and Redux on the frontend and using Java-based API and MySQL database on the backend. Thre's also an automated process for testing the system (to make sure there are no srious programming errors) and for deploying the new version to NRM's servers.
+New front-end developers Anton and Fredrik started working at NRM in early November. We started building **Collections manager module**, which will become the tool for museum employees to do core collection management and curatorial work. The biggest task has been setting up a new system for developing the module. In technical terms, we are using React and Redux on the frontend and using Java-based API and MySQL database on the backend. There's also an automated process for testing the system (to make sure there are no serious programming errors) and for deploying the new version to NRM's servers.
 
 We have set up an "Alpha version" of the collection manager - this is meant for testing the system by anyone. New features and other changes we are making are published on the alpha version almost every day. Alpha is accessible at two addresses:
 
