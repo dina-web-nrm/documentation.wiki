@@ -17,13 +17,13 @@ We have set up an "Alpha version" of the collection manager - this is meant for 
 
 NRM's mammal collection was selected as the pilot collection, meaning we will concentrate first on building tools for them in particular, then expanding to other collections later.
 
-The Alpha version contains a basic form for recording mammal specimen data, specifically data from an old card catalogue. It includes basic fields and some validation, and connects to the database. The design of the form is still preliminary, and will change considerably during the next month.
+The Alpha version contains a basic form for recording mammal specimen data, specifically data from an old card catalogue. It includes basic fields and some validation, and connects to the database. The design of the form is still preliminary, and will change considerably in the near future.
 
 There's also a very basic first version of a search form. Users are also able to change the language of the user interface between English and Swedish, though many Swedish translations are still missing.
 
 ### Next we are going to do
 
-The goal is to build the mammal specimen record form to such a stage that meaningful testing by end users from the mammal collection is possible. This includes working on:
+The goal of the next sprint is to build the mammal specimen record form to such a stage that meaningful testing by end users from the mammal collection is possible. This includes working on:
 
 - Finishing basic platform for developing and deploying.
 - Creating a simple form that can be tested by mammal collection users. Save specimen data to the database, using the collections API. Add necessary fields. Design the form for better usability.
