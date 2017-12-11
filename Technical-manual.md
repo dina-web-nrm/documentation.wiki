@@ -40,9 +40,12 @@ Currently (12/2017) user management is handled using plain dockerized Keycloak w
 
 ## Taxonomy management
 
-Taxonomy management mdoule will be used to manage taxon names and classifications. Currently (12/2017) a mockup API is used for support the collections management module development. Development of a taxonomy module will be reviewed later.
+Taxonomy management module will be used to manage taxon names and classifications. Currently (12/2017) a mockup API is used for support the collections management module development. Development of a taxonomy module will be reviewed later.
 
 * [Slim-taxonomy](https://github.com/DINA-Web/slim-taxonomy) - Mockup API
+
+## Media Server
+ * [mediaserver-module](https://github.com/DINA-Web/mediaserver-module)
 
 ## Other
 
