@@ -2,8 +2,6 @@ News about DINA progress. Later these will be published on Vega also.
 
 *More news expected after 2018-01-09*
 
-# NB If you found this page: THIS STILL PRELIMINARY.
-
 ## 2017-12-07
 
 ### Happened during last month
