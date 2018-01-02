@@ -1,6 +1,8 @@
 The DINA-project aims to create a collection management system for natural history museums. This manual contains:
 
 - **[[Overview]]** of the project goals, principles and decisions
+- **[[News]]** - what has been happening with the project
+
 - **[[User manual]]** for users of the system
 - **[[Technical manual]]** for system administrators and developers
 - **[[Development manual]]** for developers
