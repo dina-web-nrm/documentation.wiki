@@ -1,5 +1,6 @@
 - [[Home]]
 - [[Overview]]
+- [[News]]
 - [[User Manual]]
    - [[Liaison Manual]]
 - [[Technical Manual]]
