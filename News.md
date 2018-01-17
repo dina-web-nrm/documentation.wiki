@@ -2,6 +2,21 @@ News about DINA progress. Later these will be published on Vega also.
 
 *More news expected after 2018-01-09*
 
+## 2018-01-16
+
+### Happened during last month
+
+We had a five-week sprint due to Christmas vacations.
+
+Work concentrated on followingh areas:
+
+Planning data migration. New tools for transforming, validating and migrating the mammal collection data to DINA were planned and partly done.
+
+"Notification platform"
+
+
+
+
 ## 2017-12-07
 
 ### Happened during last month
