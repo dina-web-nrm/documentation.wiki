@@ -8,11 +8,14 @@ News about DINA progress. Later these will be published on Vega also.
 
 We had a five-week sprint due to Christmas vacations.
 
-Work concentrated on followingh areas:
+Work concentrated on following areas:
 
-Planning data migration. New tools for transforming, validating and migrating the mammal collection data to DINA were planned and partly done.
+**Planning data migration**. New tools for transforming, validating and migrating the mammal collection data to DINA were planned and partly done.
 
-"Notification platform"
+So-called **notification platform**: A set of tools to show users error messages, help texts and other kind of notifications, which help using the system. The goal is to have help texts and other information presented to the users in understandable format and at the point where they are needed, instead of having completely separate manual somewhere else.
+
+**Extending the database** (and the API used to access it) to handle mammal specimen data. This is something that is continuosly worked on, whenever new fields are added to specimen record forms.
+
 
 
 
