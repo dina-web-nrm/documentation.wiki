@@ -1,6 +1,6 @@
 News about DINA progress. Later these will be published on Vega also.
 
-*More news expected after 2018-01-09*
+*More news expected after 2018-01-23*
 
 ## 2018-01-16
 
