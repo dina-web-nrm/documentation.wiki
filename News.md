@@ -22,6 +22,14 @@ So-called **notification platform**: A set of tools to show users error messages
 
 ### Next we are going to do
 
+* Better locality management (partly done already)
+* Better catalogue number handling
+* More fields for determination, and allowing multiple determinations in one specimen
+* Planning for
+    * How to handle curated localities and connect specimens to them. A curated locality is a pre-defined geographical area, for example a country or a trap site. 
+    * Feature observations: how to handle e.g. different kinds of measurements
+    * How dates are handled
+
 
 ## 2017-12-07
 
