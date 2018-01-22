@@ -14,7 +14,10 @@ We had a five-week sprint due to Christmas vacations. Things done during the spr
 
 **Extending the database** (and the API used to access it) to handle mammal specimen data. This is something that is continuosly worked on, whenever new fields are added to specimen record forms.
 
-We also created a **basic platform for developing and deploying** the user interface. [Technical list of new features can be seen at Github](https://github.com/DINA-Web/dina-collections-ui/pulls?utf8=%E2%9C%93&q=is%3Apr), and the lastest UI is available at https://alpha-cm-mock.dina-web.net/ and https://alpha-cm.dina-web.net/
+We also created a **basic platform for developing and deploying** the user interface. [Technical list of new features can be seen at Github](https://github.com/DINA-Web/dina-collections-ui/pulls?utf8=%E2%9C%93&q=is%3Apr), and the lastest UI is available at
+
+* https://alpha-cm-mock.dina-web.net/ (mockup data, any login) 
+* https://alpha-cm.dina-web.net/ (database data, ask login from team(at)mail.dina-web.net)
 
 So-called **notification platform**: A set of tools to show users error messages, help texts and other kind of notifications, which help using the system. The goal is to have help texts and other information presented to the users in understandable format and at the point where they are needed, instead of having completely separate manual somewhere else.
 
