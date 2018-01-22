@@ -25,6 +25,8 @@ So-called **notification platform**: A set of tools to show users error messages
 
 ### Next we are going to do
 
+During the next sprint (2018-01-16/23) we will design and add more features with the aim of strarting testing the system with real specimen data soon.
+
 * Better locality management (partly done already)
 * Better catalogue number handling
 * More fields for determination, and allowing multiple determinations in one specimen
