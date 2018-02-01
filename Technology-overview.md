@@ -1,4 +1,4 @@
-List of tools used & notes on where and how they are used.
+This page gives an overview of tools currently in use & notes on where and how they are used.
 
 ## Backend
 
@@ -6,7 +6,7 @@ Linux
 - All servers run on Linux. See infrastructure inventory list on networkd drive for details.
 
 Docker
-- Virtualization of some services
+- Virtualization of most services
 - Use mostly docker-compose to manage containers
 
 MySQL
@@ -14,16 +14,16 @@ MySQL
 - Collections module database
 
 Liquibase
-- Tracking & versioning database changes
+- (not currently) Tracking & versioning database changes
 
 Keycloak
 - Account & user management
 
-Java
+Java + Wildfly
 - Most backend developmemt
 
-Wildfly
-- Most backend development
+Javascript & Node-js
+- Some backend development, e.g. dina-schema
 
 JUnit?
 - Testing
@@ -36,16 +36,16 @@ JSON-API
 - Standard for basic features for web services (e.g. using verbs, basic response structure, pagination, sorting).
 - May be deviated from if third-party tool has other kind of stable and restful API (= no need to wrap everything)
 
-Blueprint API and JSON Schema
+JSON Schema
 - Documenting and validating API's
 
 ## Frontend
 
 JavaScript
-- Including Node.js & NPM
+- Using Node.js & NPM as tools
 
 Ember.js
-- Accounts module UI
+- (on hold) Accounts module UI
 
 React + Redux
 - Collections module
