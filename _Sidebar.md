@@ -4,6 +4,7 @@
 - [[User Manual]]
    - [[Liaison Manual]]
 - [[Technical Manual]]
+   - [[Architecture overview]]
    - [[Technology overview]]
    - [[Account Management]]
    - [[Collection Management]]
