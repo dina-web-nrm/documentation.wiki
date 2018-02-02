@@ -21,6 +21,11 @@ In addition we worked on better login/logout system, improved code testing.
 Try these out in the Alpha mock version at: https://alpha-cm-mock.dina-web.net/
 (use random username and password)
 
+There are also new and improved tools for supporting the development of the system:
+- [Test coverate report](https://alpha-cm-mock.dina-web.net/coverage/index.html)
+- [UI component documentation](https://alpha-cm-mock.dina-web.net/storybook/index.html?selectedKind=coreModules%2Fbootstrap%2FDefaultLoader&selectedStory=Not%20loading&full=0&down=1&left=1&panelRight=0&downPanel=storybook%2Factions%2Factions-panel)
+- [API documentation](https://alpha-api-docs.dina-web.net/?url=https://alpha-api-docs.dina-web.net/openApi.json&docExpansion=false&defaultModelRendering=model&defaultModelExpandDepth=0)
+
 ### Next we are going to do
 
 - Develop better catalogue number handling: the ability to choose between automatically assigned (preferred) or user-defined catalogue numbers.
