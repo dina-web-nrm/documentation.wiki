@@ -1,4 +1,4 @@
-**<span style="color: #dd0000;">WORK-IN-PROGRESS: NEW PROJECT PLAN IS IN THE PROCESS OF BEING FORMALLY ACCEPTED.</span>**
+**<span style="color: #dd0000;">WORK-IN-PROGRESS: NEW DINA-IRIS PROJECT PLAN IS IN THE PROCESS OF BEING FORMALLY ACCEPTED.</span>**
 
 The DINA-project aims to create a collection management system for natural history museums. The project operates on three levels:
 
