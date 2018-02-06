@@ -1,5 +1,7 @@
 News about DINA progress. Later these will be published on Vega also.
 
+[News Ottawa](https://github.com/DINA-Web/documentation/wiki/News-Ottawa)
+
 *More news expected after 2018-02-13*
 
 ## 2018-01-30
