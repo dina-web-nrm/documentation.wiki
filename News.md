@@ -14,7 +14,7 @@ Data model has been restructured in significant ways. The aim here is to provide
 
 API is now built using Javascript and Node. This allows using same technology and code on both frontend (user interface) and backend (API and database), and using a "single source of truth" to specify the data model and data validation rules. This will reduce complexity and room for errors.
 
-Database was swicthed to PostgreSQL, which allows more powerful and flexible document-oriented functionality than previously used MySQL. The user interface has also been adjusted to use the new database and API.
+Database was switched to PostgreSQL, which allows more powerful and flexible document-oriented functionality than previously used MySQL. The user interface has also been adjusted to use the new database and API.
 
 DINA International Technical Committee held a meeting in Berlin in late February, sharing progress and discussing how to proceed. NRM will continue with building first version of the collection management system fro NRM's Mammal collection, AAFC will focus on SeqDB and a taxonomy service, and MfN will work on label and data migration tools. The partners will together continue on high-level long-term planning for generic cross-collection system.
 
