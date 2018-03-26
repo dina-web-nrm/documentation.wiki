@@ -2,7 +2,30 @@ News about DINA progress. Later these will be published on Vega also.
 
 [News Ottawa](https://github.com/DINA-Web/documentation/wiki/News-Ottawa)
 
-*More news expected after 2018-03-21*
+*More news expected after 2018-04-03*
+
+## 2018-03-26
+
+### Happened during last sprint
+
+The entry form now includes refined feature observation handling. This allows recording multiple features (measurements, bone counts, sex and age), and additional information about these features and how they were recorded (method,/unit, date, person and remarks). This can be be later customized to allow more efficient handling of the most important features in a given collection.
+
+Infrastructure work in the background continues (data model, database and testing), as well as preparing for migrating data from current system to DINA by documenting the data.
+
+We have new designs ready for:
+- Physical objects
+- Handling of different types of dates 
+- Record evends, i.e. information about when the data was previously saved and where
+- Curatorial assessments, e.g. status and condition of specimens
+
+### Next we are going to do
+
+- Develop new features accoring to the designs made, including
+   - Curated locality handling: adding and editing curated localities and connecting them to specimens.
+   - Several physical objects
+- Design new features
+   - Hangling storage locations
+   - Adding additional identifiers, e.g. from different data management systems
 
 ## 2018-03-13
 
