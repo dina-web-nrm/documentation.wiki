@@ -8,7 +8,9 @@ News about DINA progress. Later these will be published on Vega also.
 
 ### Happened during last sprint
 
-The entry form now includes refined feature observation handling. This allows recording multiple features (measurements, bone counts, sex and age), and additional information about these features and how they were recorded (method,/unit, date, person and remarks). This can be be later customized to allow more efficient handling of the most important features in a given collection.
+The entry form now includes refined **feature observation handling**. This allows recording multiple features (measurements, bone counts, sex and age), and additional information about these features and how they were recorded (method,/unit, date, person and remarks). This can be be later customized to allow more efficient handling of the most important features in a given collection.
+
+![FeatureObservations v 0.2](https://github.com/DINA-Web/documentation/raw/master/news-assets/featureobs02.png)
 
 Infrastructure work in the background continues (data model, database and testing), as well as preparing for migrating data from current system to DINA by documenting the data.
 
