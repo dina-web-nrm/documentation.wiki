@@ -12,7 +12,7 @@ We we mostly adding new fields and features to the specimen registration form:
 
 Ability to add several **physical objects and curatorial assessments** about them. A curatorial assessment means information about the object’s existence and condition at a given time.
 
-![Physical Object](https://github.com/DINA-Web/documentation/raw/master/news-assets/physicalObject.png)
+https://github.com/DINA-Web/documentation/raw/master/news-assets/pysicalObject.png
 
 This shows an example of a specimen consisting of a skeleton and a skin that was previously missing.
 
