@@ -1,6 +1,6 @@
-News about DINA progress. Later these will be published on Vega also.
+News about DINA progress.
 
-* [News Ottawa](https://github.com/DINA-Web/documentation/wiki/News-Ottawa)
+* [News from Ottawa](https://github.com/DINA-Web/documentation/wiki/News-Ottawa)
 
 *More news expected after 2018-04-16*
 
@@ -16,7 +16,7 @@ Ability to add several **physical objects and curatorial assessments** about the
 
 *This shows an example of a specimen consisting of a skeleton and a skin that was previously missing.*
 
-**Curatorial name field**. This means the name which is used e.g. for storage, without being a “real” determination.
+Field for the **locally accepted taxon name** used for a specimen. This means the name which is used e.g. for storage, without being a “real” determination.
 
 **Read-only data field**. This is a temporary storage place for any data that has not yet been put into proper fields on DINA-Web, or is still waiting for data cleaning. This makes data migration faster, as a specimen can be migrated into the system even if contains some special fields.
 
