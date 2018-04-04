@@ -12,7 +12,7 @@ We we mostly adding new fields and features to the specimen registration form:
 
 Ability to add several **physical objects and curatorial assessments** about them. A curatorial assessment means information about the object’s existence and condition at a given time.
 
-IMAGE
+![physicalObject](https://github.com/DINA-Web/documentation/raw/master/news-assets/physicalObject.png)
 This shows an example of a specimen consisting of a skeleton and a skin that was previously missing.
 
 **Curatorial name field**. This means the name which is used e.g. for storage, without being a “real” determination.
@@ -21,7 +21,7 @@ This shows an example of a specimen consisting of a skeleton and a skin that was
 
 There is also an **early prototype of a curated locality management** tool. (Accessible form the left sidebar.) This can be used to browser, add and edit hierarchical localities, e.g. continents, countries and provinces. It can also be customized to work with other hierarchical data, e.g. taxonomy and storage locations (e.g. rooms and cabinets). This is work-in-progress, and contains some known bugs.
 
-IMAGE
+![curatedSideBySide](https://github.com/DINA-Web/documentation/raw/master/news-assets/curatedSideBySide.png)
 The tool offers also a side-by-side view which allows editing locality data while seeing the related localities.
 
 ### Next we are going to do
