@@ -14,7 +14,7 @@ Ability to add several **physical objects and curatorial assessments** about the
 
 ![Physical Object](https://github.com/DINA-Web/documentation/raw/master/news-assets/pysicalObject.png)
 
-This shows an example of a specimen consisting of a skeleton and a skin that was previously missing.
+*This shows an example of a specimen consisting of a skeleton and a skin that was previously missing.*
 
 **Curatorial name field**. This means the name which is used e.g. for storage, without being a “real” determination.
 
@@ -24,7 +24,7 @@ There is also an **early prototype of a curated locality management** tool. (Acc
 
 ![Curated](https://github.com/DINA-Web/documentation/raw/master/news-assets/curatedSideBySide.png)
 
-The tool offers also a side-by-side view which allows editing locality data while seeing the related localities.
+*The tool offers also a side-by-side view which allows editing locality data while seeing the related localities.*
 
 ### Next we are going to do
 
