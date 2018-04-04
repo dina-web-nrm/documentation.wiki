@@ -10,16 +10,16 @@ News about DINA progress. Later these will be published on Vega also.
 
 We we mostly adding new fields and features to the specimen registration form:
 
-Ability to add several *physical objects and “curatorial assessments”* about them. A curatorial assessment means information about the object’s existence and condition at a given time.
+Ability to add several **physical objects and curatorial assessments** about them. A curatorial assessment means information about the object’s existence and condition at a given time.
 
 IMAGE
 This shows an example of a specimen consisting of a skeleton and a skin that was previously missing.
 
-*Curatorial name field*. This means the name which is used e.g. for storage, without being a “real” determination.
+**Curatorial name field**. This means the name which is used e.g. for storage, without being a “real” determination.
 
-*Read-only data field*. This is a temporary storage place for any data that has not yet been put into proper fields on DINA-Web, or is still waiting for data cleaning. This makes data migration faster, as a specimen can be migrated into the system even if contains some special fields.
+**Read-only data field**. This is a temporary storage place for any data that has not yet been put into proper fields on DINA-Web, or is still waiting for data cleaning. This makes data migration faster, as a specimen can be migrated into the system even if contains some special fields.
 
-There is also an *early prototype of a curated locality management* tool. (Accessible form the left sidebar.) This can be used to browser, add and edit hierarchical localities, e.g. continents, countries and provinces. It can also be customized to work with other hierarchical data, e.g. taxonomy and storage locations (e.g. rooms and cabinets).
+There is also an **early prototype of a curated locality management** tool. (Accessible form the left sidebar.) This can be used to browser, add and edit hierarchical localities, e.g. continents, countries and provinces. It can also be customized to work with other hierarchical data, e.g. taxonomy and storage locations (e.g. rooms and cabinets). This is work-in-progress, and contains some known bugs.
 
 IMAGE
 The tool offers also a side-by-side view which allows editing locality data while seeing the related localities.
