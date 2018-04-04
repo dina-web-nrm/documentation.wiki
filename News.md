@@ -17,7 +17,7 @@ Infrastructure work in the background continues (data model, database and testin
 We have new designs ready for:
 - Physical objects
 - Handling of different types of dates 
-- Record evends, i.e. information about when the data was previously saved and where
+- Record events, i.e. information about when the data was previously saved and where
 - Curatorial assessments, e.g. status and condition of specimens
 
 Latest features can be viewed at https://alpha-cm.dina-web.net (username "john doe", ask password from DINA team at NRM)
@@ -26,11 +26,11 @@ The mock data version is not actively updated anymore, since the new Javascript-
 
 ### Next we are going to do
 
-- Develop new features accoring to the designs made, including
+- Develop new features according to the designs made, including
    - Curated locality handling: adding and editing curated localities and connecting them to specimens.
    - Several physical objects
 - Design new features
-   - Hangling storage locations
+   - Handling storage locations
    - Adding additional identifiers, e.g. from different data management systems
 
 ## 2018-03-13
