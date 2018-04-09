@@ -4,7 +4,7 @@ News about DINA progress.
 
 *More news expected after 2018-04-16*
 
-## 2018-03-04
+## 2018-04-03
 
 ### Happened during last sprint
 
