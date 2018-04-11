@@ -23,40 +23,28 @@ Guidelines provide recommendations and best practices on how to build the DINA s
 Collections management module is a tool for managing specimen data.
 
 * Collections management module
-   * [Frontend UI for collections](https://github.com/DINA-Web/dina-collections-ui)
-   * [Backend API for collections](https://github.com/DINA-Web/collections)
-   * [DINA collections data model](https://github.com/DINA-Web/dina-collections-data-model)
-   * [DINA collections data model use cases](https://github.com/DINA-Web/dina-collections-data-model-use-cases)
-   * [DINA Semantic UI](https://github.com/DINA-Web/dina-semantic-ui)
+   * [Monorepo for front- and backend](https://github.com/DINA-Web/dina-collections)
 
 ## Accounts management (user management)
 
 Accounts management is used for managing user accounts, authentication and permissions.
 
-Currently (12/2017) user management is handled using plain dockerized Keycloak with UI design customized for DINA. The Accounts management module is not currently developed further, but its status will be reviewed later.
+User management is handled using plain dockerized Keycloak with UI design customized for DINA. The Accounts management module is not currently developed further, but its status will be reviewed later.
 
 * [Keycloak-docker](https://github.com/DINA-Web/keycloak-docker) Keycloak with UI design customized for DINA
-* [Accounts management module](https://github.com/DINA-Web/accounts-docker) - STOPPED AT LEAST TEMPORARILY
+* [Accounts management module](https://github.com/DINA-Web/accounts-docker) - ON HOLD
 
 ## Taxonomy management
 
-Taxonomy management module will be used to manage taxon names and classifications. Currently (12/2017) a mockup API is used for support the collections management module development. Development of a taxonomy module will be reviewed later.
+Taxonomy management module will be used to manage taxon names and classifications. A simple taxonomy API is included in the [collections repository](https://github.com/DINA-Web/dina-collections), whereas more comprehensive taxonomy service is being planned.
 
-* [Slim-taxonomy](https://github.com/DINA-Web/slim-taxonomy) - Mockup API
+* [Taxonomy](https://github.com/DINA-Web/taxonomy) - Taxonomy service
 
 ## Media Server
+
  * [mediaserver-module](https://github.com/DINA-Web/mediaserver-module)
 
 ## Other
 
 * [seqdb Docker](https://github.com/DINA-Web/seqdb-docker)
 * [Proxy Docker](https://github.com/DINA-Web/proxy-docker) - Common reverse proxy for dockerized services
-
-## Old repositories
-
-Old beta collection management module consists of these repositories:
-
-* [Classifications API](https://github.com/DINA-Web/classifications-api) - REST API for ALA name matching tool
-* [Collections UI](https://github.com/DINA-Web/collections-ui)
-* [Collections API](https://github.com/DINA-Web/collections-api)
-* [Bootstrap](https://github.com/DINA-Web/bootstrap) - Collection management dockerized
