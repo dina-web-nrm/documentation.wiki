@@ -11,22 +11,18 @@ Docker
 
 MySQL
 - Accounts module Keycloak database
-- Collections module database
 
-Liquibase
-- (not currently) Tracking & versioning database changes
+PostgreSQL
+- Collections module, using combined relational and document-oriented model
 
 Keycloak
 - Account & user management
 
-Java + Wildfly
-- Most backend developmemt
+Java + Wildfly + JUnit
+- Some backend development
 
 Javascript & Node-js
-- Some backend development, e.g. dina-schema
-
-JUnit?
-- Testing
+- Some backend development, e.g. collections service
 
 Nginx
 - Web servers
@@ -44,9 +40,6 @@ JSON Schema
 JavaScript
 - Using Node.js & NPM as tools
 
-Ember.js
-- (on hold) Accounts module UI
-
 React + Redux
 - Collections module
 - Includes tools for managing development & builds, e.g. Webpack, Grunt?
@@ -54,7 +47,7 @@ React + Redux
 Semantic UI
 - Collections module
 
-Bootstrap
+Ember.js and Bootstrap
 - Accounts module
 
 Storybook
@@ -65,10 +58,3 @@ Git & Github
 
 Travis CI
 - Continuous integration and testing
-
-## Possible tools **TBD**
-
-Taxonomy tools
-- GBIF Checklistbank
-- ALA name matching tool
-- Taxonworks
