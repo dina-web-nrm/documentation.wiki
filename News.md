@@ -6,8 +6,6 @@ News about DINA progress.
 
 ## 2018-04-16
 
-2018-04-16
-
 ### Happened during last sprint
 
 New features added on the registration form:
