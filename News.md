@@ -8,7 +8,7 @@ News about DINA progress.
 
 ### Happened during last sprint
 
-Mush of the sprint was spent on infrastructure work: making the system more robust and easy to expand further. Also support for editing taxonomy data was added, but this is not yet visible for users.
+Much of the sprint was spent on infrastructure work: making the system more robust and easy to expand further. Also support for editing taxonomy data was added, but this is not yet visible for users.
 
 New fields were added to the registration form for:
 - Type specimen data
