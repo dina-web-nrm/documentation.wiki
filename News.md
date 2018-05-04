@@ -3,7 +3,9 @@ News about DINA progress.
 * [News from Naturhistoriska riksmuseet, Stockholm](http://www.nrm.se/english/researchandcollections/bioinformaticsandgenetics/ourresearch/dinaproject.9004645.html)
 * [News from AACF, Ottawa](https://github.com/DINA-Web/documentation/wiki/News-Ottawa)
 
-# Archived news from Naturhistoriska riksmuseet
+
+
+## Archived news from Naturhistoriska riksmuseet:
 
 ## 2018-05-02
 
