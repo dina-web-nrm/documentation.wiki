@@ -1,5 +1,12 @@
 News about DINA progress from Ottawa Team
 
+## 2018-05-04
+### Happened during last couple of weeks :)
+The [seqdb-api](https://github.com/AAFC-BICoE/seqdb-api) project is now created on GitHub.
+
+Started discussion on 
+[Modules user authorization handling](https://github.com/DINA-Web/guidelines/issues/40) and [How to handle file upload?](https://github.com/DINA-Web/guidelines/issues/39).
+
 ## 2018-02-06
 ### Happened during last two weeks
 
