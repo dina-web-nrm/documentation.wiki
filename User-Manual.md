@@ -10,5 +10,5 @@ This user manual will describe how to use the DINA-Web collection management sys
 
 ## Processes
 
-- [Working with new collections]
-- [Migration of collection data]
+- [[Working with new collections]]
+- [[Migration of collection data]]
