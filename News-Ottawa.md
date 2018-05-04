@@ -10,6 +10,7 @@ Started discussion on
 ### Next we are going to
 * Complete first iteration on `seqdb-api`
 * Add more to the `taxonomy` project based on discussion and https://github.com/DINA-Web/taxonomy/issues/5
+* Continue to work on the mapping between the [GGBN proposed standard](http://terms.tdwg.org/wiki/GGBN_Data_Standard) and SeqDB.
 
 ## 2018-02-06
 ### Happened during last two weeks
