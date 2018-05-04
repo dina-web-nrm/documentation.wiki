@@ -7,6 +7,10 @@ The [seqdb-api](https://github.com/AAFC-BICoE/seqdb-api) project is now created 
 Started discussion on 
 [Modules user authorization handling](https://github.com/DINA-Web/guidelines/issues/40) and [How to handle file upload?](https://github.com/DINA-Web/guidelines/issues/39).
 
+### Next we are going to
+* Complete first iteration on `seqdb-api`
+* Add more to the `taxonomy` project based on discussion and https://github.com/DINA-Web/taxonomy/issues/5
+
 ## 2018-02-06
 ### Happened during last two weeks
 
