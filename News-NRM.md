@@ -1,3 +1,6 @@
+**DINA Web development news from Swedish Museum of Natural History, Stockholm.**
+
+
 ## 2018-06-12
 
 ### Happened during last sprint
