@@ -1,3 +1,19 @@
+## 2018-06-12
+
+### Happened during last sprint
+
+Work has been focused on designing and developing search.
+
+### Next we are going to
+
+Continue work with search. First version should be ready in June.
+
+During the summer vacation period work will be done on
+- User interface improvements
+- Data migration
+- Infrastructure that is needed for putting the system into production (e.g. production server, backups and restores)
+
+
 ## 2018-05-28
 
 ### Happened during last two sprints
