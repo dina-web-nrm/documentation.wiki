@@ -21,6 +21,8 @@ Most of the data from the mammal collection has been migratyed into the system (
    - Tree data manager (e.g. taxonomy, localities)
 - Work on infrastructure, preparing for putting the system into production
 
+![Search tool](https://github.com/DINA-Web/documentation/raw/master/news-assets/search.mp4)
+
 
 ## 2018-06-12
 
