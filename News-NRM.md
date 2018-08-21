@@ -1,5 +1,26 @@
 **DINA Web development news from Swedish Museum of Natural History, Stockholm.**
 
+## 2018-08-14
+
+### Happened during the summer
+
+New search interface is finished. It allows
+- Searching specimens using c.10 different filters (more to be added soon)
+- Viewing a list of results, using infinite scroll (ie. more specimens are loaded as you scroll)
+- Customizing what fields are shown on the list of results
+- Switching between search results, viewing single specimen and adding new specimens
+
+We also designed how to improve and simplify the user interface, especially the entry form. This work will continue before launching the first production version.
+
+Most of the data from the mammal collection has been migratyed into the system (though this will not be publicly shown in for the time being). Migration will happen in steps, so that potential difficulties with some of the data will not prevent migrating rest of the data. 
+
+### Next we are going to
+
+- Improve the user interface:
+   - Entry form 
+   - Tree data manager (e.g. taxonomy, localities)
+- Work on infrastructure, preparing for putting the system into production
+
 
 ## 2018-06-12
 
