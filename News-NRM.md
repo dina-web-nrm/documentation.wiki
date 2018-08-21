@@ -10,6 +10,10 @@ New search interface is finished. It allows
 - Customizing what fields are shown on the list of results
 - Switching between search results, viewing single specimen and adding new specimens
 
+See videos of the UI:
+- [Video of search tool](https://github.com/DINA-Web/documentation/raw/master/news-assets/search.mp4)
+- [Video of tree data editor](https://github.com/DINA-Web/documentation/raw/master/news-assets/tree-data.mp4)
+
 We also designed how to improve and simplify the user interface, especially the entry form. This work will continue before launching the first production version.
 
 Most of the data from the mammal collection has been migratyed into the system (though this will not be publicly shown in for the time being). Migration will happen in steps, so that potential difficulties with some of the data will not prevent migrating rest of the data. 
@@ -21,7 +25,6 @@ Most of the data from the mammal collection has been migratyed into the system (
    - Tree data manager (e.g. taxonomy, localities)
 - Work on infrastructure, preparing for putting the system into production
 
-![Search tool](https://github.com/DINA-Web/documentation/raw/master/news-assets/search.mp4)
 
 
 ## 2018-06-12
