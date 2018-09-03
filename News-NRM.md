@@ -1,5 +1,22 @@
 **DINA Web development news from Swedish Museum of Natural History, Stockholm.**
 
+## 2018-08-28
+
+### Happened during previous two weeks
+
+We have mostly been working on the user interface, including
+- Finishing search tools
+- Improving specimen entry form
+- Improving tee data forms (for localities, taxa, agents and storage locations)
+
+### Next we are going to
+
+- Continue polishing the user interface, to make it more intuitive and efficient to use.
+- Adding few smaller features, e.g. for handling catalogue numbers and help texts and 
+- Build a tool for exporting specimen data in spreadsheet format.
+
+We are also increasingly working on the infrastructure, preparing for putting the system in production. The goal is to have the first collection (mammal collection from Stockholm) using the system by the end of the year. Before that we have to test the system with the end users, fix any bugs found, and set up e.g. deployment and backup processes.
+
 ## 2018-08-14
 
 ### Happened during the summer
