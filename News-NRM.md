@@ -16,7 +16,7 @@ Tree data navigation and entry/edit forms have also been improved.
 
 ![Tree data editor currently](https://github.com/DINA-Web/documentation/raw/master/news-assets/tree-data-2018-09.png)
 
-Search tool is nouw roughly ready for production use. Search results can be exported into a SCV file, with columns selected by the user. (Later we will work on the format of the CSV, e.g. how to handle fields which may have multiple values.)
+Search tool is now roughly ready for production use. Search results can be exported into a CSV file, with columns selected by the user. (Later we will work on the format of the CSV, e.g. how to handle fields which may have multiple values.)
 
 ### Next we are going to
 
