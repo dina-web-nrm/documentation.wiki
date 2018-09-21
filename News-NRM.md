@@ -10,11 +10,11 @@ The previous two sprints have both focused on same kind of issues:
 
 The record form has been divided into sequential sections, which are shown to the user one at a time. Sections can be navigated using left sidebar and previous/next buttons. This is to make the form less cluttered and easier to understand to the user. Feedback about this has been positive.
 
-PICTURE
-
 Date fields have been redesigned to allow handling of differenct kinds of dates (single dates, ranges and end dates).
 
 Tree data navigation and entry/edit forms have also been improved.
+
+![Tree data editor currently](https://github.com/DINA-Web/documentation/raw/master/news-assets/tree-data-2018-09.png)
 
 Search tool is nouw roughly ready for production use. Search results can be exported into a SCV file, with columns selected by the user. (Later we will work on the format of the CSV, e.g. how to handle fields which may have multiple values.)
 
