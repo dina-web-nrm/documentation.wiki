@@ -1,5 +1,30 @@
 **DINA Web development news from Swedish Museum of Natural History, Stockholm.**
 
+## 2018-09-21
+
+### Happened during previous month
+
+The previous two sprints have both focused on same kind of issues:
+- Making the user interface better and easier to use
+- Working on infrastructure in preparation of putting the system into full testing and then into production
+
+The record form has been divided into sequential sections, which are shown to the user one at a time. Sections can be navigated using left sidebar and previous/next buttons. This is to make the form less cluttered and easier to understand to the user. Feedback about this has been positive.
+
+PICTURE
+
+Date fields have been redesigned to allow handling of differenct kinds of dates (single dates, ranges and end dates).
+
+Tree data navigation and entry/edit forms have also been improved.
+
+Search tool is nouw roughly ready for production use. Search results can be exported into a SCV file, with columns selected by the user. (Later we will work on the format of the CSV, e.g. how to handle fields which may have multiple values.)
+
+### Next we are going to
+
+- Continue polishing the user interface, to make it more intuitive and efficient to use.
+- Working on the infrastructure, preparing for putting the system in production.
+
+The goal is to have the first collection (mammal collection from Stockholm) using the system by the end of the year. Before that we have to test the system with the end users, fix any bugs found, and set up and test e.g. deployment and backup processes.
+
 ## 2018-08-28
 
 ### Happened during previous two weeks
