@@ -1,5 +1,16 @@
 **DINA Web development news from Swedish Museum of Natural History, Stockholm.**
 
+## 2019-01-02
+
+The last three months have been spent on improving the *DINA Collections* system and preparing it for production testing, by
+- Doing heavy improvements in user interface
+- Migrating all relevant data from the pilot system
+- Doing testing and data verification
+
+The aim is now to publish a fully capable testing version of DINA Collections in February. This includes all features that are needed to manage the pilot collection (Mammals at NRM) with the same service level as using their current system. The difference is that DINA Collections is not just a system for one collection, but a generic database and platform to be which can flexibly be customized for other collections also.
+
+The project is now in a transition phase and waiting a new project manager, new project plan and new decisions on the long-term future, so development news will probably be less frequent.
+
 ## 2018-09-21
 
 ### Happened during previous month
