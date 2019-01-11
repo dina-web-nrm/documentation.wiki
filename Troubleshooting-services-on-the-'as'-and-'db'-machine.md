@@ -1,4 +1,4 @@
-**CONTENT COPIED FROM THE OLD DINA BLOG - UNNEEDED PARTS SHOULD BE REMOVED.**
+**Disclaimer:** _CONTENT COPIED FROM THE OLD DINA BLOG (UNNEEDED PARTS SHOULD BE REMOVED)._
 
 In case of DINA-Web operational emergencies… you could try to restart stuff! But first please have a read on the suggested order of actions below:
 
